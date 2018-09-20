@@ -66,9 +66,9 @@ PanglaoDB is a database for the scientific community interested in exploration o
 [https://scquery.cs.cmu.edu/](https://scquery.cs.cmu.edu/)
 
 
-7.- References
+## 7.- References
 
-8.- Publications
+## 8.- Publications
 
 Single cell Symposia Singapore (due October 12th )
 http://www.cell-symposia.com/single-cells/
