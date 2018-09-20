@@ -62,6 +62,8 @@ PanglaoDB is a database for the scientific community interested in exploration o
 ### SCDB 
 [https://db.cngb.org/scdb/](https://db.cngb.org/scdb/)
 
+### scquery
+[https://scquery.cs.cmu.edu/](https://scquery.cs.cmu.edu/)
 
 
 7.- References
