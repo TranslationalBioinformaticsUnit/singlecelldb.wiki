@@ -40,7 +40,11 @@
 
 ## 4.- Automatic data processing
 
+(https://omictools.com/single-cell-rna-seq-category)
+
 (https://www.jcvi.org/nsforest-machine-learning-method-identify-marker-genes-single-cellsingle-nuclei-rna-sequencing-data)
+
+(https://www.ncbi.nlm.nih.gov/pubmed/28346451/)
 
 ## 5.- Infrastructure
 * Public hosted mySQL database?
