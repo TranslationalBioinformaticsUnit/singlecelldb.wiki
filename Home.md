@@ -18,9 +18,6 @@
 ### EBI
 [https://www.ebi.ac.uk/gxa/sc/home](https://www.ebi.ac.uk/gxa/sc/home)
 
-### RIKEN
-[http://single-cell.clst.riken.jp/](http://single-cell.clst.riken.jp/)
-
 ### Human Cell Atlas
 
 [https://preview.data.humancellatlas.org/](https://preview.data.humancellatlas.org/)
