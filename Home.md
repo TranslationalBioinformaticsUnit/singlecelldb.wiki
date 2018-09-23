@@ -40,6 +40,8 @@
 
 ## 4.- Automatic data processing
 
+(https://www.jcvi.org/nsforest-machine-learning-method-identify-marker-genes-single-cellsingle-nuclei-rna-sequencing-data)
+
 ## 5.- Infrastructure
 * Public hosted mySQL database?
 * Hosting original data files
