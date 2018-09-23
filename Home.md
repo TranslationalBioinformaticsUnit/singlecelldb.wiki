@@ -29,7 +29,7 @@
 ## 2.- Data schema
 
 [Cell Ontology](http://obofoundry.org/ontology/cl.html)
-(https://www.ebi.ac.uk/ols/ontologies/efo/terms?iri=http%3A%2F%2Fwww.ebi.ac.uk%2Fefo%2FEFO_0000324)
+[Experimental Factor Ontology - Cell type](https://www.ebi.ac.uk/ols/ontologies/efo/terms?iri=http%3A%2F%2Fwww.ebi.ac.uk%2Fefo%2FEFO_0000324)
 
 ## 3.- Automatic data retrieval
 
