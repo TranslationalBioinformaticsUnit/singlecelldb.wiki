@@ -40,11 +40,14 @@
 
 ## 4.- Automatic data processing
 
-(https://omictools.com/single-cell-rna-seq-category)
+Single-cell RNA sequencing data analysis software tools
+https://omictools.com/single-cell-rna-seq-category
 
-(https://www.jcvi.org/nsforest-machine-learning-method-identify-marker-genes-single-cellsingle-nuclei-rna-sequencing-data)
+NSforest: A Machine Learning Method to Identify Marker Genes from Single Cell/Single Nuclei RNA Sequencing Data
+https://www.jcvi.org/nsforest-machine-learning-method-identify-marker-genes-single-cellsingle-nuclei-rna-sequencing-data
 
-(https://www.ncbi.nlm.nih.gov/pubmed/28346451/)
+SC3: consensus clustering of single-cell RNA-seq data.
+https://www.ncbi.nlm.nih.gov/pubmed/28346451/
 
 ## 5.- Infrastructure
 * Public hosted mySQL database?
@@ -71,6 +74,10 @@ PanglaoDB is a database for the scientific community interested in exploration o
 
 ### scquery
 [https://scquery.cs.cmu.edu/](https://scquery.cs.cmu.edu/)
+
+### Broad Institute Single CEll Portal
+https://portals.broadinstitute.org/single_cell
+
 
 http://betsholtzlab.org/VascularSingleCells/database.html
 
