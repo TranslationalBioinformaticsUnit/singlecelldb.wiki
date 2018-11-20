@@ -49,6 +49,15 @@ https://www.jcvi.org/nsforest-machine-learning-method-identify-marker-genes-sing
 SC3: consensus clustering of single-cell RNA-seq data.
 https://www.ncbi.nlm.nih.gov/pubmed/28346451/
 
+Analysis of single cell RNA-seq data
+https://hemberg-lab.github.io/scRNA.seq.course/index.html
+
+Single-cell RNA sequencing (Cell Ranger)
+https://bioinformatics.uconn.edu/single-cell-rna-sequencing-cell-ranger-2/
+
+Drop-seq
+http://mccarrolllab.org/dropseq/
+
 ## 5.- Infrastructure
 * Public hosted mySQL database?
 * Hosting original data files
