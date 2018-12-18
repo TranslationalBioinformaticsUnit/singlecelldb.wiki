@@ -1,6 +1,6 @@
 # 2018-12-18
 
-Elements to consider:
+## Elements to consider:
 
 **Automatic search**: 
 * Search needs to be implemented 
@@ -23,9 +23,9 @@ Elements to consider:
 **Mapping between element**
 * Case studies: 
     
-## Visualisation
+**Visualisation**
 
-# Additional elements:
+##  Additional elements:
 
 **Ontology**: 
 * Cell annotation.
