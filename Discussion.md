@@ -11,20 +11,22 @@ Elements to consider:
 
 **Automatic Process: common workflow language.**
 * Pre-processing: Manjula.
-** VPN will be settled this will be solved.
+* VPN will be settled this will be solved.
 
-Post-processed: Alberto.
-    VPN will be settled this will be solved.
-    Deep networks: 
-        What is a good fine-tuning?
-        How the deep network is explaining our data?
-    Additional: dropouts, etc.    
-Mapping between element
-    Case studies: 
+**Post-processed:** Alberto.
+* VPN will be settled this will be solved.
+* Deep networks: 
+* What is a good fine-tuning?
+* How the deep network is explaining our data?
+* Additional: dropouts, etc.    
+
+**Mapping between element**
+* Case studies: 
     
-Visualisation
+## Visualisation
 
-Additional elements:
-Ontology: 
-    Cell annotation.
-    Possible to add questions
+# Additional elements:
+
+**Ontology**: 
+* Cell annotation.
+* Possible to add questions
