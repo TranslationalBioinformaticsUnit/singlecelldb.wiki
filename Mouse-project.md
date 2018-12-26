@@ -7,8 +7,21 @@ Single-cell transcriptional profiling using RNA sequencing allows the identifica
 Saunders A, Macosko EZ, Wysoker A, Goldman M et al. **Molecular Diversity and Specializations among the Cells of the Adult Mouse Brain**. Cell 2018 Aug 9;174(4):1015-1030.e16.
 
 Paper: http://sci-hub.tw/https://doi.org/10.1016/j.cell.2018.07.028
+
 Data: http://dropviz.org/
+
+GEO: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116470
+
+SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP151685
 
 Amit Zeisel, Hannah Hochgerner, Peter Lönnerberg, Anna Johnsson, Fatima Memic, Job van der Zwan, Martin Häring, Emelie Braun, Lars E. Borm, Gioele La Manno, Simone Codeluppi, Alessandro Furlan, Kawai Lee, Nathan Skene, Kenneth D. Harris, Jens Hjerling-Leffler, Ernest Arenas, Patrik Ernfors, Ulrika Marklund, Sten Linnarsson. **Molecular Architecture of the Mouse Nervous System**, Cell, 2018, Volume 174(4), 999-1014.e22
 
+SRA: https://www.ncbi.nlm.nih.gov/sra/SRP135960
+
 Zheng GX, Terry JM, Belgrader P, Ryvkin P et al. **Massively parallel digital transcriptional profiling of single cells**. Nat Commun 2017 Jan 16;8:14049.
+
+Paper:
+
+
+
+Data: https://support.10xgenomics.com/single-cell-gene-expression/datasets/1.3.0/1M_neurons
