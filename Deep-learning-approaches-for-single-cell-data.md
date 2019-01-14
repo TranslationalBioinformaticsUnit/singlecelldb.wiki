@@ -55,13 +55,7 @@ We proposed **VASC** (deep Variational Autoencoder for scRNA-seq data), a deep m
 
 **Code**: https://github.com/wang-research/VASC
 
-### Neural Data Visualization for Scalable and Generalizable Single Cell Analysis
 
-We introduce **net-SNE**, which trains a neural network to learn a high quality visualization of single cells that newly generalizes to unseen data. While matching the visualization quality of t-SNE on 14 benchmark data sets of varying sizes, from hundreds to 1.3 million cells, net-SNE also effectively positions previously unseen cells, even when an entire subtype is missing from the initial data set or when the new cells are from a different sequencing experiment.
-
-**Link**: https://www.biorxiv.org/content/early/2018/03/27/289223
-
-**Code**: https://github.com/hhcho/netsne
 
 ### Variational Autoencoder for Unmasking Tumor Heterogeneity from Single Cell Genomic Data
 
@@ -88,13 +82,6 @@ We developed Similarity Weighted Nonnegative Embedding (**SWNE**), which enhance
 **Code**: https://github.com/yanwu2014/swne
 
 
-### Evaluation of UMAP as an alternative to t-SNE for single-cell data
-
-Uniform Manifold Approximation and Projection (**UMAP**) is a recently-published non-linear dimensionality reduction technique. Another such algorithm, t-SNE, has been the default method for such task in the past years. Herein we comment on the usefulness of UMAP high-dimensional cytometry and single-cell RNA sequencing, notably highlighting faster runtime and consistency, meaningful organization of cell clusters and preservation of continuums in UMAP compared to t-SNE.
-
-**Link**: https://www.biorxiv.org/content/early/2018/04/10/298430
-
-**Code**: https://github.com/lmcinnes/umap/
 
 ### Visualization and analysis of single-cell RNA-seq data by kernel-based similarity learning
 
@@ -126,3 +113,31 @@ To enable effective interrogation of multiple scRNA-Seq datasets, we have develo
 **Link**: https://www.biorxiv.org/content/early/2018/08/16/393280
 
 **Code**: https://github.com/SydneyBioX/scMerge
+
+## Visualization 
+
+The art of using t-SNE for single-cell transcriptomics
+
+Here we describe a protocol for successful exploratory data analysis using **t-SNE**. They include PCA initialisation, multi-scale similarity kernels, exaggeration, and downsampling-based initialisation for very large data sets. We use published single-cell RNA-seq data sets to demonstrate that this protocol yields superior results compared to the naive application of t-SNE.
+
+**Link**: https://www.biorxiv.org/content/early/2018/10/25/453449
+
+**Code**: https://github.com/berenslab/rna-seq-tsne
+
+### Neural Data Visualization for Scalable and Generalizable Single Cell Analysis
+
+We introduce **net-SNE**, which trains a neural network to learn a high quality visualization of single cells that newly generalizes to unseen data. While matching the visualization quality of t-SNE on 14 benchmark data sets of varying sizes, from hundreds to 1.3 million cells, net-SNE also effectively positions previously unseen cells, even when an entire subtype is missing from the initial data set or when the new cells are from a different sequencing experiment.
+
+**Link**: https://www.biorxiv.org/content/early/2018/03/27/289223
+
+**Code**: https://github.com/hhcho/netsne
+
+### Evaluation of UMAP as an alternative to t-SNE for single-cell data
+
+Uniform Manifold Approximation and Projection (**UMAP**) is a recently-published non-linear dimensionality reduction technique. Another such algorithm, t-SNE, has been the default method for such task in the past years. Herein we comment on the usefulness of UMAP high-dimensional cytometry and single-cell RNA sequencing, notably highlighting faster runtime and consistency, meaningful organization of cell clusters and preservation of continuums in UMAP compared to t-SNE.
+
+**Link**: https://www.biorxiv.org/content/early/2018/04/10/298430
+
+**Code**: https://github.com/lmcinnes/umap/
+
+https://github.com/alabarga/Parametric-t-SNE
