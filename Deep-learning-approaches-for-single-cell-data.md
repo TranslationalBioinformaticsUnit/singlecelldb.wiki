@@ -78,3 +78,35 @@ We propose a novel variational auto-encoder-based method for analysis of single-
 **Link**: https://www.biorxiv.org/content/early/2018/05/16/318295
 
 **Code**: https://github.com/chgroenbech/scVAE
+
+### Visualizing and interpreting single-cell gene expression datasets with Similarity Weighted Nonnegative Embedding
+
+We developed Similarity Weighted Nonnegative Embedding (**SWNE**), which enhances interpretation of datasets by embedding the genes and factors that separate cell states alongside the cells on the visualization, captures local structure better than t-SNE and existing methods, and maintains fidelity when visualizing global structure. SWNE uses nonnegative matrix factorization to decompose the gene expression matrix into biologically relevant factors, embeds the cells, genes and factors in a 2D visualization, and uses a similarity matrix to smooth the embeddings.
+
+**Link**: https://www.biorxiv.org/content/early/2018/06/22/276261
+
+**Code**: https://github.com/yanwu2014/swne
+
+
+### Evaluation of UMAP as an alternative to t-SNE for single-cell data
+
+Uniform Manifold Approximation and Projection (**UMAP**) is a recently-published non-linear dimensionality reduction technique. Another such algorithm, t-SNE, has been the default method for such task in the past years. Herein we comment on the usefulness of UMAP high-dimensional cytometry and single-cell RNA sequencing, notably highlighting faster runtime and consistency, meaningful organization of cell clusters and preservation of continuums in UMAP compared to t-SNE.
+
+**Link**: https://www.biorxiv.org/content/early/2018/04/10/298430
+
+**Code**: https://github.com/lmcinnes/umap/
+
+### Visualization and analysis of single-cell RNA-seq data by kernel-based similarity learning
+
+We propose a novel similarity-learning framework, **SIMLR** (single-cell interpretation via multi-kernel learning), which learns an appropriate distance metric from the data for dimension reduction, clustering and visualization applications.
+
+**Link**: https://www.biorxiv.org/content/early/2017/02/28/052225
+
+**Code**: https://github.com/BatzoglouLabSU/SIMLR
+
+
+### Automated, probabilistic assignment of cell types in scRNA-seq data
+
+**cellassign** automatically assigns single-cell RNA-seq data to known cell types across thousands of cells accounting for patient and batch specific effects. Information about a priori known markers cell types is provided as input to the model in the form of a (binary) marker gene by cell-type matrix. cellassign then probabilistically assigns each cell to a cell type, removing subjective biases from typical unsupervised clustering workflows.
+
+**Code**: https://github.com/irrationone/cellassign
