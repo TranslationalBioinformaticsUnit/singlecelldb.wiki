@@ -122,10 +122,28 @@ Dimensionality reduction of single-cell RNA-seq high-dimensional datasets is ess
 
 **Code**: https://github.com/epierson9/ZIFA
 
+### A single-cell gene expression profile annotation tool using reference datasets
+
+We introduce **scMatch**, which directly annotates single cells by identifying their closest match in large reference datasets. We used this strategy to annotate various single-cell datasets and evaluated the impacts of sequencing depth, similarity metric and reference datasets. 
+
+**Code**: ttps://github.com/forrest-lab/scmatch
+
+### A web server for comparative analysis of single-cell RNA-seq data
+
+We present **scQuery**, a web server which uses our neural networks and fast matching methods to determine cell types, key genes, and more.
+
+
+**Link**: https://www.biorxiv.org/content/early/2018/05/31/323238
+
+**Code**: https://github.com/AmirAlavi/scrna_nn
+
+https://github.com/mruffalo/sc-rna-seq-pipeline
+
+https://github.com/AmirAlavi/single_cell_deg
 
 ## Visualization 
 
-The art of using t-SNE for single-cell transcriptomics
+### The art of using t-SNE for single-cell transcriptomics
 
 Here we describe a protocol for successful exploratory data analysis using **t-SNE**. They include PCA initialisation, multi-scale similarity kernels, exaggeration, and downsampling-based initialisation for very large data sets. We use published single-cell RNA-seq data sets to demonstrate that this protocol yields superior results compared to the naive application of t-SNE.
 
@@ -174,5 +192,15 @@ iS-CellR (Interactive platform for Single-cell RNAseq) is a web-based Shiny appl
 **Link**: https://academic.oup.com/bioinformatics/article/34/24/4305/5048937
 
 **Code**: https://github.com/immcore/iS-CellR
+
+**Tags**: **R**, **shiny**
+
+### Molecular Diversity and Specializations among the Cells of the Adult Mouse Brain.
+
+Shiny app for visualization, exploration of mouse brain single cell gene expression
+
+**Link**: http://sci-hub.tw/https://doi.org/10.1016/j.cell.2018.07.028
+
+**Code**: https://github.com/broadinstitute/dropviz
 
 **Tags**: **R**, **shiny**
