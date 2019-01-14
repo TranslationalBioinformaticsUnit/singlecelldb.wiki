@@ -39,7 +39,7 @@ We demonstrate that **scGen** learns cell type and species specific response imp
 
 ### Imputation of single-cell gene expression with an autoencoder neural network
 
-We treated zeros as missing values and developed deep learning methods to impute the missing values, exploiting the dependence structure across genes and across cells. Specifically, our LATE (Learning with AuToEncoder) method trains an autoencoder directly on scRNA-seq data with random initial values of the parameters, whereas our TRANSLATE (TRANSfer learning with LATE) method further allows for the use of a reference gene expression data set to provide LATE with an initial set of parameter estimates. 
+We treated zeros as missing values and developed deep learning methods to impute the missing values, exploiting the dependence structure across genes and across cells. Specifically, our **LATE** (Learning with AuToEncoder) method trains an autoencoder directly on scRNA-seq data with random initial values of the parameters, whereas our **TRANSLATE** (TRANSfer learning with LATE) method further allows for the use of a reference gene expression data set to provide LATE with an initial set of parameter estimates. 
 
 **Link**: https://www.biorxiv.org/content/early/2018/12/29/504977
 
@@ -70,3 +70,11 @@ Here we are proposing **Dhaka** a variational autoencoder based single cell anal
 **Link**: https://www.biorxiv.org/content/early/2018/04/19/183863
 
 **Code**: https://github.com/MicrosoftGenomics/Dhaka
+
+Variational auto-encoders for single-cell gene expression data
+
+We propose a novel variational auto-encoder-based method for analysis of single-cell RNA sequencing data (**scVAE**) data. It avoids data preprocessing by using raw count data as input and can robustly estimate the expected gene expression levels and a latent representation for each cell. We show for several scRNA-seq data sets that our method outperforms recently proposed scRNA-seq methods in clustering cells. 
+
+**Link**: https://www.biorxiv.org/content/early/2018/05/16/318295
+
+**Code**: https://github.com/chgroenbech/scVAE
