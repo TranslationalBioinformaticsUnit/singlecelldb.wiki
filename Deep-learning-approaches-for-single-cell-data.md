@@ -141,6 +141,20 @@ https://github.com/mruffalo/sc-rna-seq-pipeline
 
 https://github.com/AmirAlavi/single_cell_deg
 
+### Using Neural Networks for Reducing the Dimensions of Single-Cell RNA-Seq Data
+
+We develop and test a method based on neural networks (NN) for the analysis and retrieval of single cell RNA-Seq data. We tested various NN architectures, some of which incorporate prior biological knowledge, and used these to obtain a reduced dimension representation of the single cell expression data. We show that the NN method improves upon prior methods in both, the ability to correctly group cells in experiments not used in the training and the ability to correctly infer cell type or state by querying a database of tens of thousands of single cell profiles. Such database queries (which can be performed using our web server) will enable researchers to better characterize cells when analyzing heterogeneous scRNA-Seq samples. 
+
+**Link**: https://academic.oup.com/nar/article/45/17/e156/4056711
+
+### A tool for unsupervised projection of single cell RNA-seq data
+
+Here, we present **scmap**, a method for projecting cells from a scRNA-seq experiment onto the cell-types or individual cells identified in other experiments
+
+**Link**: https://www.biorxiv.org/content/early/2017/11/29/150292
+
+**Code**: https://github.com/hemberg-lab/scmap
+
 ## Visualization 
 
 ### The art of using t-SNE for single-cell transcriptomics
