@@ -118,3 +118,11 @@ Here we present a new generalizable method (**scPred**) for prediction of cell t
 **Link**: https://www.biorxiv.org/content/early/2018/12/03/369538
 
 **Code**: https://github.com/IMB-Computational-Genomics-Lab/scPred
+
+### Integration of multiple single-cell transcriptomics datasets leveraging stable expression and pseudo-replication
+
+To enable effective interrogation of multiple scRNA-Seq datasets, we have developed a novel algorithm, named scMerge, that removes unwanted variation by combining stably expressed genes and utilizing pseudo-replicates across datasets. Analysis of large collections of publicly available datasets demonstrates that scMerge performs well in multiple scenarios and enhances biological discovery, including inferring cell developmental trajectories.
+
+**Link**: https://www.biorxiv.org/content/early/2018/08/16/393280
+
+**Code**: https://github.com/SydneyBioX/scMerge
