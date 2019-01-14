@@ -204,3 +204,11 @@ Shiny app for visualization, exploration of mouse brain single cell gene express
 **Code**: https://github.com/broadinstitute/dropviz
 
 **Tags**: **R**, **shiny**
+
+CellAtlasSearch: a scalable search engine for single cells 
+
+We have recently shown how Locality Sensitive Hashing (LSH) improves speed and accuracy of cell type clustering (14). **CellAtlasSearch** implements LSH on the powerful GPU architecture to attain an unmatched speed in archiving and querying expression data. Hashing based low dimensional encoding of expression profiles makes data transactions efficient and inexpensive, thus future-proof.
+
+**Link**: https://academic.oup.com/nar/article/46/W1/W141/5000022
+
+**Code**: http://www.cellatlassearch.com/
