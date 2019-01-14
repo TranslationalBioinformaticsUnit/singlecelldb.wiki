@@ -87,10 +87,15 @@ PanglaoDB is a database for the scientific community interested in exploration o
 ### Broad Institute Single CEll Portal
 https://portals.broadinstitute.org/single_cell
 
-
 http://betsholtzlab.org/VascularSingleCells/database.html
 
 http://dropviz.org/
+
+### Cell Atlas Search
+
+Users can query with one or multiple single-cell expression profiles to retrieve the top matches from a large database of the single cell and bulk expression profiles along with relevant meta-information. 
+
+http://www.cellatlassearch.com/
 
 ## 7.- References
 
