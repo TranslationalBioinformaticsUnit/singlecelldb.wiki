@@ -110,3 +110,11 @@ We propose a novel similarity-learning framework, **SIMLR** (single-cell interpr
 **cellassign** automatically assigns single-cell RNA-seq data to known cell types across thousands of cells accounting for patient and batch specific effects. Information about a priori known markers cell types is provided as input to the model in the form of a (binary) marker gene by cell-type matrix. cellassign then probabilistically assigns each cell to a cell type, removing subjective biases from typical unsupervised clustering workflows.
 
 **Code**: https://github.com/irrationone/cellassign
+
+### Cell type prediction at single-cell resolution
+
+Here we present a new generalizable method (**scPred**) for prediction of cell type(s), using a combination of unbiased feature selection from a reduced-dimension space, and machine-learning classification. scPred solves several problems associated with the identification of individual gene feature selection, and is able to capture subtle effects of many genes, increasing the overall variance explained by the model, and correspondingly improving the prediction accuracy. 
+
+**Link**: https://www.biorxiv.org/content/early/2018/12/03/369538
+
+**Code**: https://github.com/IMB-Computational-Genomics-Lab/scPred
