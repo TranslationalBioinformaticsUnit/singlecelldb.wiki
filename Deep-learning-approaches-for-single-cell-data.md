@@ -3,7 +3,7 @@
 
 ### Single cell RNA-seq denoising using a deep count autoencoder
 
-We propose a deep count autoencoder network (DCA) to denoise scRNA-seq datasets. DCA takes the count distribution, overdispersion and sparsity of the data into account using a zero-inflated negative binomial noise model, and nonlinear gene-gene or gene-dispersion interactions are captured. Our method scales linearly with the number of cells and can therefore be applied to datasets of millions of cells. We demonstrate that DCA denoising improves a diverse set of typical scRNA-seq data analyses using simulated and real datasets. DCA outperforms existing methods for data imputation in quality and speed, enhancing biological discovery.
+We propose a deep count autoencoder network (**DCA**) to denoise scRNA-seq datasets. DCA takes the count distribution, overdispersion and sparsity of the data into account using a zero-inflated negative binomial noise model, and nonlinear gene-gene or gene-dispersion interactions are captured. Our method scales linearly with the number of cells and can therefore be applied to datasets of millions of cells. We demonstrate that DCA denoising improves a diverse set of typical scRNA-seq data analyses using simulated and real datasets. DCA outperforms existing methods for data imputation in quality and speed, enhancing biological discovery.
 
 **Link**: https://www.biorxiv.org/content/early/2018/04/13/300681
 
@@ -11,11 +11,62 @@ We propose a deep count autoencoder network (DCA) to denoise scRNA-seq datasets.
 
 **Tags**: **tensorflow**, **python**, **autoencoder**
 
+### Deep generative modeling for single-cell transcriptomics
+
+Single-cell transcriptome measurements can reveal unexplored biological diversity, but they suffer from technical noise and bias that must be modeled to account for the resulting uncertainty in downstream analyses. Here we introduce single-cell variational inference (**scVI**), a ready-to-use scalable framework for the probabilistic representation and analysis of gene expression in single cells. scVI uses stochastic optimization and deep neural networks to aggregate information across similar cells and genes and to approximate the distributions that underlie observed expression values, while accounting for batch effects and limited sensitivity. We used scVI for a range of fundamental analysis tasks including batch correction, visualization, clustering, and differential expression, and achieved high accuracy for each task.
+
+**Link**: https://people.eecs.berkeley.edu/~jregier/publications/lopez2018deep.pdf
+
+**Code**: https://github.com/YosefLab/scVI
+
+### Generative modeling and latent space arithmetics predict single-cell perturbation response across cell types, studies and species
+
+We demonstrate that **scGen** learns cell type and species specific response implying that it captures features that distinguish responding from non-responding genes and cells. With the upcoming availability of large-scale atlases of organs in healthy state, we envision scGen to become a tool for experimental design through in silico screening of perturbation response in the context of disease and drug treatment.
+
+**Link**: https://www.biorxiv.org/content/early/2018/12/14/478503
+
+**Code**: https://github.com/theislab/scGen
+
 ### Exploring Single-Cell Data with Deep Multitasking Neural Networks
 
-SAUCIE, a deep neural network that leverages the high degree of parallelization and scalability offered by neural networks, as well as the deep representation of data that can be learned by them to perform many single-cell data analysis tasks, all on a unified representation
+**SAUCIE**, a deep neural network that leverages the high degree of parallelization and scalability offered by neural networks, as well as the deep representation of data that can be learned by them to perform many single-cell data analysis tasks, all on a unified representation
 
 **Link**: https://www.biorxiv.org/content/early/2019/01/03/237065
 
 **Code**: https://github.com/KrishnaswamyLab/SAUCIE/
 
+**Tags**: **tensorflow**, **python**, **autoencoder**
+
+### Imputation of single-cell gene expression with an autoencoder neural network
+
+We treated zeros as missing values and developed deep learning methods to impute the missing values, exploiting the dependence structure across genes and across cells. Specifically, our LATE (Learning with AuToEncoder) method trains an autoencoder directly on scRNA-seq data with random initial values of the parameters, whereas our TRANSLATE (TRANSfer learning with LATE) method further allows for the use of a reference gene expression data set to provide LATE with an initial set of parameter estimates. 
+
+**Link**: https://www.biorxiv.org/content/early/2018/12/29/504977
+
+**Code**: https://github.com/audreyqyfu/LATE
+
+**Tags**: **tensorflow**, **python**, **autoencoder**
+
+### VASC: dimension reduction and visualization of single cell RNA sequencing data by deep variational autoencoder
+
+We proposed **VASC** (deep Variational Autoencoder for scRNA-seq data), a deep multi-layer generative model, for the unsupervised dimension reduction and visualization of scRNA-seq data. It can explicitly model the dropout events and find the nonlinear hierarchical feature representations of the original data. 
+
+**Link**: https://www.biorxiv.org/content/early/2017/10/06/199315
+
+**Code**: https://github.com/wang-research/VASC
+
+### Neural Data Visualization for Scalable and Generalizable Single Cell Analysis
+
+We introduce **net-SNE**, which trains a neural network to learn a high quality visualization of single cells that newly generalizes to unseen data. While matching the visualization quality of t-SNE on 14 benchmark data sets of varying sizes, from hundreds to 1.3 million cells, net-SNE also effectively positions previously unseen cells, even when an entire subtype is missing from the initial data set or when the new cells are from a different sequencing experiment.
+
+**Link**: https://www.biorxiv.org/content/early/2018/03/27/289223
+
+**Code**: https://github.com/hhcho/netsne
+
+### Variational Autoencoder for Unmasking Tumor Heterogeneity from Single Cell Genomic Data
+
+Here we are proposing **Dhaka** a variational autoencoder based single cell analysis tool to transform genomic data to a latent encoded feature space that is more efficient in differentiating between the hidden tumor subpopulations.
+
+**Link**: https://www.biorxiv.org/content/early/2018/04/19/183863
+
+**Code**: https://github.com/MicrosoftGenomics/Dhaka
