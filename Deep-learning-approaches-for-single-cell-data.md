@@ -114,6 +114,15 @@ To enable effective interrogation of multiple scRNA-Seq datasets, we have develo
 
 **Code**: https://github.com/SydneyBioX/scMerge
 
+Dimensionality reduction for zero-inflated single cell gene expression analysis
+
+Dimensionality reduction of single-cell RNA-seq high-dimensional datasets is essential for visualization and analysis, but single-cell RNA-seq data is challenging for classical dimensionality reduction methods because of the prevalence of dropout events leading to zero-inflated data. Here we develop a dimensionality reduction method, (Z)ero (I)nflated (F)actor (A)nalysis (**ZIFA**), which explicitly models the dropout characteristics, and show that it improves performance on simulated and biological datasets.
+
+**Link**: https://www.biorxiv.org/content/early/2015/06/14/019141
+
+**Code**: https://github.com/epierson9/ZIFA
+
+
 ## Visualization 
 
 The art of using t-SNE for single-cell transcriptomics
@@ -140,4 +149,30 @@ Uniform Manifold Approximation and Projection (**UMAP**) is a recently-published
 
 **Code**: https://github.com/lmcinnes/umap/
 
-https://github.com/alabarga/Parametric-t-SNE
+**Code**: https://github.com/alabarga/Parametric-t-SNE
+
+### Single Cell Interactive Visualisation and Analysis
+
+**scIVA** is an interactive web-tool for visualisation and analysis of single cell RNA-Seq data.
+
+**Code**: https://github.com/IMB-Computational-Genomics-Lab/scIVA
+
+**Tags**: **R**, **shiny**
+
+### Single-cell RNAseq cluster assessment and visualization
+
+**scClustViz** provides an interactive interface for visualisation, assessment, and biological interpretation of cell-type classifications in scRNAseq experiments that can be easily added to existing analysis pipelines, enabling customization by bioinformaticians while enabling biologists to explore their results without the need for computational expertise.
+
+**Link**: https://f1000research.com/articles/7-1522/v1
+
+**Code**: https://github.com/BaderLab/scClustViz
+
+**Tags**: **R**, **shiny**
+
+iS-CellR (Interactive platform for Single-cell RNAseq) is a web-based Shiny application designed to provide a comprehensive analysis of single-cell RNA sequencing data. iS-CellR provides a fast method for filtering and normalization of raw data, dimensionality reductions (linear and non-linear) to identify cell types clusters, differential gene expression analysis to locate markers, and inter-/intra-sample heterogeneity analysis.
+
+**Link**: https://academic.oup.com/bioinformatics/article/34/24/4305/5048937
+
+**Code**: https://github.com/immcore/iS-CellR
+
+**Tags**: **R**, **shiny**
