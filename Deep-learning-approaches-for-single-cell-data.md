@@ -1,6 +1,5 @@
 ## Papers
 
-
 ### Single cell RNA-seq denoising using a deep count autoencoder
 
 We propose a deep count autoencoder network (**DCA**) to denoise scRNA-seq datasets. DCA takes the count distribution, overdispersion and sparsity of the data into account using a zero-inflated negative binomial noise model, and nonlinear gene-gene or gene-dispersion interactions are captured. Our method scales linearly with the number of cells and can therefore be applied to datasets of millions of cells. We demonstrate that DCA denoising improves a diverse set of typical scRNA-seq data analyses using simulated and real datasets. DCA outperforms existing methods for data imputation in quality and speed, enhancing biological discovery.
@@ -54,8 +53,6 @@ We proposed **VASC** (deep Variational Autoencoder for scRNA-seq data), a deep m
 **Link**: https://www.biorxiv.org/content/early/2017/10/06/199315
 
 **Code**: https://github.com/wang-research/VASC
-
-
 
 ### Variational Autoencoder for Unmasking Tumor Heterogeneity from Single Cell Genomic Data
 
@@ -130,7 +127,6 @@ We introduce **scMatch**, which directly annotates single cells by identifying t
 
 We present **scQuery**, a web server which uses our neural networks and fast matching methods to determine cell types, key genes, and more.
 
-
 **Link**: https://www.biorxiv.org/content/early/2018/05/31/323238
 
 **Code**: https://github.com/AmirAlavi/scrna_nn
@@ -163,8 +159,7 @@ We present a method based on low-rank approximation which successfully replaces 
 
 ### Classification of Single cells by Transfer Learning
 
-We therefore suggest a different approach for cell labeling, namely, **Castle** - classifying cells from scRNA-seq datasets
-by using a model transferred from different (previously labeled) datasets
+We therefore suggest a different approach for cell labeling, namely, **Castle** - classifying cells from scRNA-seq datasets by using a model transferred from different (previously labeled) datasets
 
 **Link**: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0205499
 
@@ -207,6 +202,8 @@ We present **rCASC** a modular RNAseq analysis workflow allowing data analysis f
  We present a new GAN called the Manifold-Aligning GAN (**MAGAN**) that aligns two manifolds such that related points in each measurement space are aligned together. We demonstrate applications of MAGAN in single-cell biology in integrating two different measurement types together. In our demonstrated examples, cells from the same tissue are measured with both genomic (single-cell RNA-sequencing) and proteomic (mass cytometry) technologies. 
 
 **Link**: https://arxiv.org/abs/1803.00385
+
+**Code**: https://github.com/KrishnaswamyLab/MAGAN
 
 ## Visualization 
 
@@ -254,7 +251,9 @@ Uniform Manifold Approximation and Projection (**UMAP**) is a recently-published
 
 **Tags**: **R**, **shiny**
 
-iS-CellR (Interactive platform for Single-cell RNAseq) is a web-based Shiny application designed to provide a comprehensive analysis of single-cell RNA sequencing data. iS-CellR provides a fast method for filtering and normalization of raw data, dimensionality reductions (linear and non-linear) to identify cell types clusters, differential gene expression analysis to locate markers, and inter-/intra-sample heterogeneity analysis.
+### Interactive platform for Single-cell RNAseq
+
+**iS-CellR** is a web-based Shiny application designed to provide a comprehensive analysis of single-cell RNA sequencing data. iS-CellR provides a fast method for filtering and normalization of raw data, dimensionality reductions (linear and non-linear) to identify cell types clusters, differential gene expression analysis to locate markers, and inter-/intra-sample heterogeneity analysis.
 
 **Link**: https://academic.oup.com/bioinformatics/article/34/24/4305/5048937
 
@@ -272,7 +271,7 @@ Shiny app for visualization, exploration of mouse brain single cell gene express
 
 **Tags**: **R**, **shiny**
 
-CellAtlasSearch: a scalable search engine for single cells 
+### CellAtlasSearch: a scalable search engine for single cells 
 
 We have recently shown how Locality Sensitive Hashing (LSH) improves speed and accuracy of cell type clustering (14). **CellAtlasSearch** implements LSH on the powerful GPU architecture to attain an unmatched speed in archiving and querying expression data. Hashing based low dimensional encoding of expression profiles makes data transactions efficient and inexpensive, thus future-proof.
 
@@ -280,7 +279,7 @@ We have recently shown how Locality Sensitive Hashing (LSH) improves speed and a
 
 **Code**: http://www.cellatlassearch.com/
 
-too-many-cells
+### too-many-cells
 
 too-many-cells is a suite of tools, algorithms, and visualizations focusing on the relationships between cell clades. This includes new ways of clustering, plotting, choosing differential expression comparisons, and more
 
