@@ -186,6 +186,28 @@ We present **rCASC** a modular RNAseq analysis workflow allowing data analysis f
 
 **Code**: https://github.com/kendomaniac/rCASC
 
+### Fast Batch Alignment of Single Cell Transcriptomes Unifies Multiple Mouse Cell Atlases into an Integrated Landscape
+
+**BBKNN** is a fast and intuitive batch effect removal tool that can be directly used in the scanpy workflow. It serves as an alternative to scanpy.api.pp.neighbors(), with both functions creating a neighbour graph for subsequent use in clustering, pseudotime and UMAP visualisation.
+
+**Link**: https://www.biorxiv.org/content/early/2018/08/22/397042
+
+**Code**: https://github.com/Teichlab/bbknn
+
+### Fast, sensitive, and flexible integration of single cell data with Harmony
+
+ Unlike available single-cell integration methods, **Harmony** can simultaneously account for multiple experimental and biological factors. We develop objective metrics to evaluate the quality of data integration. In four separate analyses, we demonstrate the superior performance of Harmony to four single-cell-specific integration algorithms. 
+
+**Link**: https://www.biorxiv.org/content/early/2018/11/05/461954
+
+**Code**: https://github.com/immunogenomics/harmony
+
+### MAGAN Aligning Biological Manifolds
+
+ We present a new GAN called the Manifold-Aligning GAN (**MAGAN**) that aligns two manifolds such that related points in each measurement space are aligned together. We demonstrate applications of MAGAN in single-cell biology in integrating two different measurement types together. In our demonstrated examples, cells from the same tissue are measured with both genomic (single-cell RNA-sequencing) and proteomic (mass cytometry) technologies. 
+
+**Link**: https://arxiv.org/abs/1803.00385
+
 ## Visualization 
 
 ### The art of using t-SNE for single-cell transcriptomics
@@ -257,3 +279,11 @@ We have recently shown how Locality Sensitive Hashing (LSH) improves speed and a
 **Link**: https://academic.oup.com/nar/article/46/W1/W141/5000022
 
 **Code**: http://www.cellatlassearch.com/
+
+too-many-cells
+
+too-many-cells is a suite of tools, algorithms, and visualizations focusing on the relationships between cell clades. This includes new ways of clustering, plotting, choosing differential expression comparisons, and more
+
+https://github.com/GregorySchwartz/too-many-cells
+
+
