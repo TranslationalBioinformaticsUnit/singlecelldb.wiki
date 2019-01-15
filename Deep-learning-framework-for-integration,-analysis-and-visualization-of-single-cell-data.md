@@ -1,4 +1,4 @@
-# Deep learning framework for integration, analysis and visualization of single-cell data
+## Abstract
 
 Single-cell transcriptional profiling using RNA sequencing allows the identification of cell types on the basis of unsupervised clustering of the transcriptome. However, differences in experimental methods and computational analyses make it challenging to compare and reuse data across experiments. We have developed a deep learning framework which performs seamless integration, analysis and visualization of single-cell data from different experiments by using a learned internal representation that allows projecting cells from an scRNA-seq dataset onto cell types or individual cells from other experiments. We applied our method to 3 recently published datasets on the mouse brain covering near 2 million cells showing that it is possible to integrate diverse scRNA-seq datasets being able to obtain a universal representation of the molecular diversity of the mouse brain. Beyond that, our generative model is able to simulate realistic scRNA-seq data that covers the full diversity of cell types. 
 
