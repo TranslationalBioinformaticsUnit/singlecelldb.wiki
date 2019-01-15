@@ -70,6 +70,14 @@ We propose a novel variational auto-encoder-based method for analysis of single-
 
 **Code**: https://github.com/chgroenbech/scVAE
 
+### Extracting a biologically relevant latent space from cancer transcriptomes with variational autoencoders
+
+Variational autoencoders (VAEs) are a deep neural network approach capable of generating meaningful latent spaces for image and text data. In this work, we sought to determine the extent to which a VAE can be trained to model cancer gene expression, and whether or not such a VAE would capture biologically-relevant features. We name our method “**Tybalt**”.
+
+**Link**: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5728678/
+
+**Code**: https://github.com/greenelab/tybalt
+
 ### Visualizing and interpreting single-cell gene expression datasets with Similarity Weighted Nonnegative Embedding
 
 We developed Similarity Weighted Nonnegative Embedding (**SWNE**), which enhances interpretation of datasets by embedding the genes and factors that separate cell states alongside the cells on the visualization, captures local structure better than t-SNE and existing methods, and maintains fidelity when visualizing global structure. SWNE uses nonnegative matrix factorization to decompose the gene expression matrix into biologically relevant factors, embeds the cells, genes and factors in a 2D visualization, and uses a similarity matrix to smooth the embeddings.
