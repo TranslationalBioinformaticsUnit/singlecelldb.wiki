@@ -27,3 +27,29 @@ Paper:
 
 
 Data: https://support.10xgenomics.com/single-cell-gene-expression/datasets/1.3.0/1M_neurons
+
+### Tabula_Muris
+
+https://s3.amazonaws.com/czbiohub-tabula-muris/TM_facs_mat.h5ad
+https://s3.amazonaws.com/czbiohub-tabula-muris/TM_droplet_mat.h5ad
+
+`import pandas
+import scanpy
+
+tm_facs_metadata = pd.read_csv('data/TM_facs_metadata.csv')
+tm_facs_data = scanpy.anndata.read_h5ad('data/TM_facs_mat.h5ad')`
+
+Some vignettes assume that you have downloaded the raw data from [Figshare](https://figshare.com/projects/Tabula_Muris_Transcriptomic_characterization_of_20_organs_and_tissues_from_Mus_musculus_at_single_cell_resolution/27733) into
+
+00_facs_raw_data: gene-cell count tables for FACS smartseq2 data and metadata
+
+01_droplet_raw_data: CellRanger output count files for droplet data and metadata
+
+
+
+### Mouse Cell Atlas Data
+
+The original data for the MCA is available on FigShare. The Satija lab has also repackaged the data for convenient use (in R) in this zip. It can be loaded as
+
+`mca.matrix = readRDS(here("data", "MCA_merged_mat.rds"))`
+`mca.metadata = read_csv(here("data", "MCA_All-batch-removed-assignments.csv"))`
