@@ -52,7 +52,7 @@ Some vignettes assume that you have downloaded the raw data from [Figshare](http
 
 ### Mouse Cell Atlas Data
 
-The original data for the MCA is available on [Figshare](https://figshare.com/articles/MCA_DGE_Data/5435866). The Satija lab has also repackaged the data for convenient use (in R) in this zip. It can be loaded as
+The original data for the MCA is available on [Figshare](https://figshare.com/articles/MCA_DGE_Data/5435866). The Satija lab has also repackaged the data for convenient use (in R) in this [zip](https://www.dropbox.com/s/8d8t4od38oojs6i/MCA.zip?dl=1). It can be loaded as
 
 ```R
 mca.matrix = readRDS(here("data", "MCA_merged_mat.rds"))
